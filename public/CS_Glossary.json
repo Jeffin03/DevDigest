@@ -4051,5 +4051,12 @@
     "topic": "UPC and NPC",
     "definition": "Usage Parameter Control (UPC) and Network Parameter Control (NPC) are functions that may be performed in a computer network. UPC may be performed at the input to a network \"to protect network resources from malicious as well as unintentional misbehaviour\". NPC is the same and done for the same reasons as UPC, but at the interface between two networks.",
     "url": "https://en.wikipedia.org/wiki/UPC_and_NPC"
+  },
+  {
+    "date_added": "2026-11-29",
+    "category": "Data Structures",
+    "topic": "Routing table",
+    "definition": "In computer networking, a routing table, or routing information base (RIB), is a data table stored in a router or a network host that lists the routes to particular network destinations, and in some cases, metrics (distances) associated with those routes. The routing table contains information about the topology of the network immediately around it.",
+    "url": "https://en.wikipedia.org/wiki/Routing_table"
   }
 ]
