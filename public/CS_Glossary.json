@@ -4044,5 +4044,12 @@
     "topic": "Defense Information System Network",
     "definition": "The Defense Information Systems Network (DISN) has been the United States Department of Defense's enterprise telecommunications network for providing data, video, and voice services for 40 years.",
     "url": "https://en.wikipedia.org/wiki/Defense_Information_System_Network"
+  },
+  {
+    "date_added": "2026-11-29",
+    "category": "Network Infrastructure",
+    "topic": "UPC and NPC",
+    "definition": "Usage Parameter Control (UPC) and Network Parameter Control (NPC) are functions that may be performed in a computer network. UPC may be performed at the input to a network \"to protect network resources from malicious as well as unintentional misbehaviour\". NPC is the same and done for the same reasons as UPC, but at the interface between two networks.",
+    "url": "https://en.wikipedia.org/wiki/UPC_and_NPC"
   }
 ]
