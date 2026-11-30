@@ -4065,5 +4065,12 @@
     "topic": "Stratavia",
     "definition": "Stratavia, formerly known as ExtraQuest, was a software company that specialized in enterprise Database and Data Center Automation, and private cloud computing enablement. Stratavia was founded by Venkat Devraj and Rainier Luistro in 2001.",
     "url": "https://en.wikipedia.org/wiki/Stratavia"
+  },
+  {
+    "date_added": "2026-11-30",
+    "category": "Artificial Intelligence",
+    "topic": "Data annotation",
+    "definition": "Data annotation is the process within a dataset of adding relevant metadata labels or tags to enable machines to interpret the data in line with its intended use. Data is a fundamental component in the development of artificial intelligence (AI). Data annotation allows AI models to interpret data. For example, it may inform the model that a particular set of pixels is a picture of a bicycle, or that a particular structure of sentence should be interpreted as a mathematical formula. Training AI models, particularly in computer vision and natural language processing, requires large volumes of annotated data. Annotation choices determine how machine learning algorithms recognize patterns and also drive the predictions they make.",
+    "url": "https://en.wikipedia.org/wiki/Data_annotation"
   }
 ]
