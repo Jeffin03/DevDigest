@@ -4058,5 +4058,12 @@
     "topic": "Routing table",
     "definition": "In computer networking, a routing table, or routing information base (RIB), is a data table stored in a router or a network host that lists the routes to particular network destinations, and in some cases, metrics (distances) associated with those routes. The routing table contains information about the topology of the network immediately around it.",
     "url": "https://en.wikipedia.org/wiki/Routing_table"
+  },
+  {
+    "date_added": "2026-11-30",
+    "category": "Infrastructure",
+    "topic": "Stratavia",
+    "definition": "Stratavia, formerly known as ExtraQuest, was a software company that specialized in enterprise Database and Data Center Automation, and private cloud computing enablement. Stratavia was founded by Venkat Devraj and Rainier Luistro in 2001.",
+    "url": "https://en.wikipedia.org/wiki/Stratavia"
   }
 ]
