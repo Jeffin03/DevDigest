@@ -4072,5 +4072,12 @@
     "topic": "Data annotation",
     "definition": "Data annotation is the process within a dataset of adding relevant metadata labels or tags to enable machines to interpret the data in line with its intended use. Data is a fundamental component in the development of artificial intelligence (AI). Data annotation allows AI models to interpret data. For example, it may inform the model that a particular set of pixels is a picture of a bicycle, or that a particular structure of sentence should be interpreted as a mathematical formula. Training AI models, particularly in computer vision and natural language processing, requires large volumes of annotated data. Annotation choices determine how machine learning algorithms recognize patterns and also drive the predictions they make.",
     "url": "https://en.wikipedia.org/wiki/Data_annotation"
+  },
+  {
+    "date_added": "2026-12-01",
+    "category": "Network Infrastructure",
+    "topic": "Etherloop",
+    "definition": "Etherloop is a hybrid technology combining aspects of Ethernet with other technologies to achieve a result not possible with either technology alone. EtherLoop was originally developed in the 1990s to allow high-speed data communication access to residential customers over standard twisted-pair telephone lines, also known as plain old telephone service (POTS). The technology development effort was begun at Northern Telecom in order to allow telephone companies to compete with the high-speed local data access then beginning to be offered by cable TV providers.",
+    "url": "https://en.wikipedia.org/wiki/Etherloop"
   }
 ]
