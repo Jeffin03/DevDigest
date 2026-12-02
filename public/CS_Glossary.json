@@ -4079,5 +4079,12 @@
     "topic": "Etherloop",
     "definition": "Etherloop is a hybrid technology combining aspects of Ethernet with other technologies to achieve a result not possible with either technology alone. EtherLoop was originally developed in the 1990s to allow high-speed data communication access to residential customers over standard twisted-pair telephone lines, also known as plain old telephone service (POTS). The technology development effort was begun at Northern Telecom in order to allow telephone companies to compete with the high-speed local data access then beginning to be offered by cable TV providers.",
     "url": "https://en.wikipedia.org/wiki/Etherloop"
+  },
+  {
+    "date_added": "2026-12-02",
+    "category": "Programming Languages",
+    "topic": "Scriptol",
+    "definition": "Scriptol is an object-oriented programming language that allows users to declare an XML document as a class. The language is universal and allows users to create dynamic web pages, as well as create scripts and binary applications.",
+    "url": "https://en.wikipedia.org/wiki/Scriptol"
   }
 ]
