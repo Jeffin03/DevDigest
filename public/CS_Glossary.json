@@ -4086,5 +4086,12 @@
     "topic": "Scriptol",
     "definition": "Scriptol is an object-oriented programming language that allows users to declare an XML document as a class. The language is universal and allows users to create dynamic web pages, as well as create scripts and binary applications.",
     "url": "https://en.wikipedia.org/wiki/Scriptol"
+  },
+  {
+    "date_added": "2026-12-03",
+    "category": "Cybersecurity",
+    "topic": "Cybercrime",
+    "definition": "Cybercrime or computer crime encompasses a wide range of criminal activities that are carried out using digital devices and/or networks. It has been variously defined as \"a crime committed on a computer network, especially the Internet\". Cybercriminals may exploit vulnerabilities in computer systems and networks to gain unauthorized access, steal sensitive information, disrupt services, and cause financial or reputational harm to individuals, organizations, and governments.",
+    "url": "https://en.wikipedia.org/wiki/Cybercrime"
   }
 ]
