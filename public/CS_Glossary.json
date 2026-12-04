@@ -4093,5 +4093,12 @@
     "topic": "Cybercrime",
     "definition": "Cybercrime or computer crime encompasses a wide range of criminal activities that are carried out using digital devices and/or networks. It has been variously defined as \"a crime committed on a computer network, especially the Internet\". Cybercriminals may exploit vulnerabilities in computer systems and networks to gain unauthorized access, steal sensitive information, disrupt services, and cause financial or reputational harm to individuals, organizations, and governments.",
     "url": "https://en.wikipedia.org/wiki/Cybercrime"
+  },
+  {
+    "date_added": "2026-12-04",
+    "category": "Infrastructure",
+    "topic": "Cloud database",
+    "definition": "A cloud database is a database that typically runs on a cloud computing platform, with access provided as a service. There are two common deployment models: users can run databases on the cloud independently, using a virtual machine image, or they can purchase access to a database service maintained by a cloud database provider. Cloud databases may use either a relational SQL or a NoSQL data model.",
+    "url": "https://en.wikipedia.org/wiki/Cloud_database"
   }
 ]
