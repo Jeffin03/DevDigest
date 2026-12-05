@@ -4100,5 +4100,12 @@
     "topic": "Cloud database",
     "definition": "A cloud database is a database that typically runs on a cloud computing platform, with access provided as a service. There are two common deployment models: users can run databases on the cloud independently, using a virtual machine image, or they can purchase access to a database service maintained by a cloud database provider. Cloud databases may use either a relational SQL or a NoSQL data model.",
     "url": "https://en.wikipedia.org/wiki/Cloud_database"
+  },
+  {
+    "date_added": "2026-12-05",
+    "category": "Infrastructure",
+    "topic": "Cloud Native Computing Foundation",
+    "definition": "The Cloud Native Computing Foundation (CNCF) is a subsidiary of the Linux Foundation founded in 2015 to support cloud-native computing.",
+    "url": "https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation"
   }
 ]
