@@ -4107,5 +4107,12 @@
     "topic": "Cloud Native Computing Foundation",
     "definition": "The Cloud Native Computing Foundation (CNCF) is a subsidiary of the Linux Foundation founded in 2015 to support cloud-native computing.",
     "url": "https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation"
+  },
+  {
+    "date_added": "2026-12-05",
+    "category": "Artificial Intelligence",
+    "topic": "Progress in artificial intelligence",
+    "definition": "Progress in artificial intelligence (AI) is the advances, milestones, and breakthroughs that have been achieved in the field of artificial intelligence over time. AI is a branch of computer science that aims to create machines and systems capable of performing tasks that typically require human intelligence. AI applications have been used in a wide range of fields including medical diagnosis, finance, robotics, law, video games, agriculture, and scientific discovery. The society as a whole is looking for artificial intelligence to be on a key factor in the upcoming years because of its potential. However, many AI applications are not perceived as AI: \"A lot of cutting-edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore.\"",
+    "url": "https://en.wikipedia.org/wiki/Progress_in_artificial_intelligence"
   }
 ]
