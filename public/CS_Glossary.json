@@ -4121,5 +4121,12 @@
     "topic": "Fabric Connect",
     "definition": "Fabric Connect, in computer networking usage, is the name used by Extreme Networks to market an extended implementation of the IEEE 802.1aq and IEEE 802.1ah-2008 standards.",
     "url": "https://en.wikipedia.org/wiki/Fabric_Connect"
+  },
+  {
+    "date_added": "2026-12-06",
+    "category": "Infrastructure",
+    "topic": "GCube system",
+    "definition": "gCube is an open source software system specifically designed and developed to enact the building and operation of a Data Infrastructure providing their users with a rich array of services suitable for supporting the co-creation of Virtual Research Environments and promoting the implementation of open science workflows and practices. It is at the heart of the D4Science Data Infrastructure.",
+    "url": "https://en.wikipedia.org/wiki/GCube_system"
   }
 ]
