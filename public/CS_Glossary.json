@@ -4142,5 +4142,12 @@
     "topic": "World model (artificial intelligence)",
     "definition": "A world model in artificial intelligence is a machine learning system that builds an internal representation of an environment. The model predicts how that environment changes over time in response to actions. Researchers design world models to help agents plan, reason, and act without constant real-world trial and error. World models differ from systems that merely classify or generate outputs. They simulate dynamics such as physics, object interactions, and causality. Early ideas date to the 1990s. Modern versions power robots, autonomous driving, and interactive video generation.",
     "url": "https://en.wikipedia.org/wiki/World_model_(artificial_intelligence)"
+  },
+  {
+    "date_added": "2026-12-08",
+    "category": "Software Engineering",
+    "topic": "Developer relations",
+    "definition": "Developer relations, abbreviated as DevRel, is an umbrella term for practices employed by an organization that builds developer-facing software to connect with the developers that use that software. Developer relations is a form of platform evangelism and the activities involved are sometimes referred to as a developer program or a DevRel program. DevRel programs often include the following:Developer marketing: Outreach and engagement activities to create awareness and encourage developers to use a product. Developer education: Product documentation and resources such as videos to aid learning a product. Developer experience: Often referred to as \"zeroth customer\" and \"friction logging\", devrel programs include using the product directly, finding problems, and improving the developer experience. Developer success: Activities to nurture and retain developers as they build and scale with a product. Community: Events, forums, and social groups around the product.",
+    "url": "https://en.wikipedia.org/wiki/Developer_relations"
   }
 ]
