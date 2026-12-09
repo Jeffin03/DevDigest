@@ -4149,5 +4149,12 @@
     "topic": "Developer relations",
     "definition": "Developer relations, abbreviated as DevRel, is an umbrella term for practices employed by an organization that builds developer-facing software to connect with the developers that use that software. Developer relations is a form of platform evangelism and the activities involved are sometimes referred to as a developer program or a DevRel program. DevRel programs often include the following:Developer marketing: Outreach and engagement activities to create awareness and encourage developers to use a product. Developer education: Product documentation and resources such as videos to aid learning a product. Developer experience: Often referred to as \"zeroth customer\" and \"friction logging\", devrel programs include using the product directly, finding problems, and improving the developer experience. Developer success: Activities to nurture and retain developers as they build and scale with a product. Community: Events, forums, and social groups around the product.",
     "url": "https://en.wikipedia.org/wiki/Developer_relations"
+  },
+  {
+    "date_added": "2026-12-09",
+    "category": "Operating Systems",
+    "topic": "History of RISC OS",
+    "definition": "RISC OS, the computer operating system developed by Acorn Computers for their ARM-based Acorn Archimedes range, was originally released in 1987 as Arthur 0.20, and soon followed by Arthur 0.30, and Arthur 1.20. The next version, Arthur 2, became RISC OS 2 and was completed in September 1988 and made available in April 1989. RISC OS 3 was released with the very earliest version of the A5000 in 1991 and contained a series of new features. By 1996 RISC OS had been shipped on over 500,000 systems.",
+    "url": "https://en.wikipedia.org/wiki/History_of_RISC_OS"
   }
 ]
