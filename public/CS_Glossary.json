@@ -4156,5 +4156,12 @@
     "topic": "History of RISC OS",
     "definition": "RISC OS, the computer operating system developed by Acorn Computers for their ARM-based Acorn Archimedes range, was originally released in 1987 as Arthur 0.20, and soon followed by Arthur 0.30, and Arthur 1.20. The next version, Arthur 2, became RISC OS 2 and was completed in September 1988 and made available in April 1989. RISC OS 3 was released with the very earliest version of the A5000 in 1991 and contained a series of new features. By 1996 RISC OS had been shipped on over 500,000 systems.",
     "url": "https://en.wikipedia.org/wiki/History_of_RISC_OS"
+  },
+  {
+    "date_added": "2026-12-09",
+    "category": "Programming Languages",
+    "topic": "Swift (programming language)",
+    "definition": "Swift is a high-level general-purpose, multi-paradigm, compiled programming language created by Chris Lattner in 2010 for Apple Inc. and maintained by the open-source community. Swift compiles to machine code and uses an LLVM-based compiler. Swift was first released in June 2014 and the Swift toolchain has shipped in Xcode since Xcode version 6, released in September 2014.",
+    "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
   }
 ]
