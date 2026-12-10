@@ -4163,5 +4163,12 @@
     "topic": "Swift (programming language)",
     "definition": "Swift is a high-level general-purpose, multi-paradigm, compiled programming language created by Chris Lattner in 2010 for Apple Inc. and maintained by the open-source community. Swift compiles to machine code and uses an LLVM-based compiler. Swift was first released in June 2014 and the Swift toolchain has shipped in Xcode since Xcode version 6, released in September 2014.",
     "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+  },
+  {
+    "date_added": "2026-12-10",
+    "category": "Artificial Intelligence",
+    "topic": "Superintelligence ban",
+    "definition": "A superintelligence ban refers to proposed legal, ethical, or policy measures intended to restrict or prohibit the development of artificial superintelligence, AI systems that would surpass human cognitive abilities in nearly all domains. The idea arises from concerns that such systems could become uncontrollable, potentially posing existential threats to humanity or causing severe social and economic disruption.",
+    "url": "https://en.wikipedia.org/wiki/Superintelligence_ban"
   }
 ]
