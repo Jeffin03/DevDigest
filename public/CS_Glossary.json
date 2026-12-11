@@ -4170,5 +4170,12 @@
     "topic": "Superintelligence ban",
     "definition": "A superintelligence ban refers to proposed legal, ethical, or policy measures intended to restrict or prohibit the development of artificial superintelligence, AI systems that would surpass human cognitive abilities in nearly all domains. The idea arises from concerns that such systems could become uncontrollable, potentially posing existential threats to humanity or causing severe social and economic disruption.",
     "url": "https://en.wikipedia.org/wiki/Superintelligence_ban"
+  },
+  {
+    "date_added": "2026-12-11",
+    "category": "Cryptography",
+    "topic": "Cover (telecommunications)",
+    "definition": "In telecommunications and tradecraft, cover is the technique of concealing or altering the characteristics of communications patterns for the purpose of denying an unauthorized receiver information that would be of value.",
+    "url": "https://en.wikipedia.org/wiki/Cover_(telecommunications)"
   }
 ]
