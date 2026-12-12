@@ -4177,5 +4177,12 @@
     "topic": "Cover (telecommunications)",
     "definition": "In telecommunications and tradecraft, cover is the technique of concealing or altering the characteristics of communications patterns for the purpose of denying an unauthorized receiver information that would be of value.",
     "url": "https://en.wikipedia.org/wiki/Cover_(telecommunications)"
+  },
+  {
+    "date_added": "2026-12-12",
+    "category": "Infrastructure",
+    "topic": "Centralized computing",
+    "definition": "Centralized computing is computing done at a central location, using terminals that are attached to a central computer. The computer itself may control all the peripherals directly, or they may be attached via a terminal server. Alternatively, if the terminals have the capability, they may be able to connect to the central computer over the network. The terminals may be text terminals or thin clients, for example.",
+    "url": "https://en.wikipedia.org/wiki/Centralized_computing"
   }
 ]
