@@ -4191,5 +4191,12 @@
     "topic": "Entropic security",
     "definition": "Entropic security is a security definition used in the field of cryptography. Modern encryption schemes are generally required to protect communications even when the attacker has substantial information about the messages being encrypted. For example, even if an attacker knows that an intercepted ciphertext encrypts either the message \"Attack\" or the message \"Retreat\", a semantically secure encryption scheme will prevent the attacker from learning which of the two messages is encrypted. However, definitions such as semantic security are too strong to achieve with certain specialized encryption schemes. Entropic security is a weaker definition that can be used in the special case where an attacker has very little information about the messages being encrypted.",
     "url": "https://en.wikipedia.org/wiki/Entropic_security"
+  },
+  {
+    "date_added": "2026-12-14",
+    "category": "Cryptography",
+    "topic": "Time-lock puzzle",
+    "definition": "A time-lock puzzle, or time-released cryptography, encrypts a message that cannot be decrypted until a specified amount of time has passed. The concept was first described by Timothy C. May, and a solution first introduced by Ron Rivest, Adi Shamir, and David A. Wagner in 1996. Time-lock puzzles are useful in cases where confidentiality of information is determined by time, such as a diarist who does not want their views released until 50 years after their death, an auction where bids are sealed until the bidding period is closed, electronic voting, and contract signing. They can additionally be used in creating further cryptographic primitives, such as verifiable delay functions and zero knowledge proofs.",
+    "url": "https://en.wikipedia.org/wiki/Time-lock_puzzle"
   }
 ]
