@@ -4198,5 +4198,12 @@
     "topic": "Time-lock puzzle",
     "definition": "A time-lock puzzle, or time-released cryptography, encrypts a message that cannot be decrypted until a specified amount of time has passed. The concept was first described by Timothy C. May, and a solution first introduced by Ron Rivest, Adi Shamir, and David A. Wagner in 1996. Time-lock puzzles are useful in cases where confidentiality of information is determined by time, such as a diarist who does not want their views released until 50 years after their death, an auction where bids are sealed until the bidding period is closed, electronic voting, and contract signing. They can additionally be used in creating further cryptographic primitives, such as verifiable delay functions and zero knowledge proofs.",
     "url": "https://en.wikipedia.org/wiki/Time-lock_puzzle"
+  },
+  {
+    "date_added": "2026-12-15",
+    "category": "Hardware",
+    "topic": "Processor register",
+    "definition": "A processor register is a quickly accessible storage location available to a computer's processor. It is a register, typically consisting of flip-flops, that provides a small amount of fast storage. Some registers have specific hardware functions when accessed, and may be read-only or write-only.",
+    "url": "https://en.wikipedia.org/wiki/Processor_register"
   }
 ]
