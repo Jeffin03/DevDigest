@@ -4205,5 +4205,12 @@
     "topic": "Processor register",
     "definition": "A processor register is a quickly accessible storage location available to a computer's processor. It is a register, typically consisting of flip-flops, that provides a small amount of fast storage. Some registers have specific hardware functions when accessed, and may be read-only or write-only.",
     "url": "https://en.wikipedia.org/wiki/Processor_register"
+  },
+  {
+    "date_added": "2026-12-16",
+    "category": "Cybersecurity",
+    "topic": "Attribution (information security)",
+    "definition": "In computer security, attribution is finding out who perpetrated an attack. Uncovering a perpetrator may give insights into various security issues, such as infiltration methods, communication channels, etc., and may help in enacting specific countermeasures. Attribution is a costly endeavor requiring considerable resources and expertise in computer forensics.",
+    "url": "https://en.wikipedia.org/wiki/Attribution_(information_security)"
   }
 ]
