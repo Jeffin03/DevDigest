@@ -4212,5 +4212,12 @@
     "topic": "Attribution (information security)",
     "definition": "In computer security, attribution is finding out who perpetrated an attack. Uncovering a perpetrator may give insights into various security issues, such as infiltration methods, communication channels, etc., and may help in enacting specific countermeasures. Attribution is a costly endeavor requiring considerable resources and expertise in computer forensics.",
     "url": "https://en.wikipedia.org/wiki/Attribution_(information_security)"
+  },
+  {
+    "date_added": "2026-12-17",
+    "category": "Cybersecurity",
+    "topic": "Distillation attack",
+    "definition": "A distillation attack, also called adversarial distillation, illicit distillation or malicious distillation, is the training of a machine learning model, usually a large language model, on outputs collected from another developer's model in breach of that developer's terms of service or access restrictions. The term derives from knowledge distillation, a standard technique in which a \"student\" model learns from the outputs of a stronger \"teacher\" model. Developers routinely distill their own models to produce smaller and cheaper versions. The companies and agencies that use the term \"distillation attack\" apply it to competitors who query a model at scale, typically through fraudulent accounts and resold access, to build a rival system for a fraction of what the original cost to develop.",
+    "url": "https://en.wikipedia.org/wiki/Distillation_attack"
   }
 ]
