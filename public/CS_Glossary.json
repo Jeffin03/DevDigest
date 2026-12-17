@@ -4219,5 +4219,12 @@
     "topic": "Distillation attack",
     "definition": "A distillation attack, also called adversarial distillation, illicit distillation or malicious distillation, is the training of a machine learning model, usually a large language model, on outputs collected from another developer's model in breach of that developer's terms of service or access restrictions. The term derives from knowledge distillation, a standard technique in which a \"student\" model learns from the outputs of a stronger \"teacher\" model. Developers routinely distill their own models to produce smaller and cheaper versions. The companies and agencies that use the term \"distillation attack\" apply it to competitors who query a model at scale, typically through fraudulent accounts and resold access, to build a rival system for a fraction of what the original cost to develop.",
     "url": "https://en.wikipedia.org/wiki/Distillation_attack"
+  },
+  {
+    "date_added": "2026-12-17",
+    "category": "Cybersecurity",
+    "topic": "Unspent transaction output",
+    "definition": "In cryptocurrencies, an unspent transaction output is a distinctive element in a subset of digital currency models. A UTXO represents a certain amount of cryptocurrency that has been authorized by a sender and is available to be spent by a recipient. The utilization of UTXOs in transaction processes is a key feature of many cryptocurrencies, but it primarily characterizes those implementing the UTXO model.",
+    "url": "https://en.wikipedia.org/wiki/Unspent_transaction_output"
   }
 ]
