@@ -4226,5 +4226,12 @@
     "topic": "Unspent transaction output",
     "definition": "In cryptocurrencies, an unspent transaction output is a distinctive element in a subset of digital currency models. A UTXO represents a certain amount of cryptocurrency that has been authorized by a sender and is available to be spent by a recipient. The utilization of UTXOs in transaction processes is a key feature of many cryptocurrencies, but it primarily characterizes those implementing the UTXO model.",
     "url": "https://en.wikipedia.org/wiki/Unspent_transaction_output"
+  },
+  {
+    "date_added": "2026-12-18",
+    "category": "Infrastructure",
+    "topic": "Google Cloud Dataflow",
+    "definition": "Google Cloud Dataflow is a fully managed service for executing Apache Beam pipelines within the Google Cloud Platform ecosystem. Dataflow provides a fully managed service for executing Apache Beam pipelines, offering features like autoscaling, dynamic work rebalancing, and a managed execution environment.",
+    "url": "https://en.wikipedia.org/wiki/Google_Cloud_Dataflow"
   }
 ]
