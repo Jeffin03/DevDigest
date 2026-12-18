@@ -4233,5 +4233,12 @@
     "topic": "Google Cloud Dataflow",
     "definition": "Google Cloud Dataflow is a fully managed service for executing Apache Beam pipelines within the Google Cloud Platform ecosystem. Dataflow provides a fully managed service for executing Apache Beam pipelines, offering features like autoscaling, dynamic work rebalancing, and a managed execution environment.",
     "url": "https://en.wikipedia.org/wiki/Google_Cloud_Dataflow"
+  },
+  {
+    "date_added": "2026-12-18",
+    "category": "Cybersecurity",
+    "topic": "Open-source software security",
+    "definition": "Open-source software security is the measure of assurance or guarantee in the freedom from danger and risk inherent to an open-source software system.",
+    "url": "https://en.wikipedia.org/wiki/Open-source_software_security"
   }
 ]
