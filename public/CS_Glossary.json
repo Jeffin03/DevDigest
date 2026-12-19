@@ -4254,5 +4254,12 @@
     "topic": "Smartphone kill switch",
     "definition": "A smartphone kill switch is a software-based security feature that allows a smartphone's owner to remotely render it inoperable if it is lost or stolen, thereby deterring theft. There have been a number of initiatives to legally require kill switches on smartphones.",
     "url": "https://en.wikipedia.org/wiki/Smartphone_kill_switch"
+  },
+  {
+    "date_added": "2026-12-19",
+    "category": "Infrastructure",
+    "topic": "AI data center",
+    "definition": "An AI data center is a specialized data center facility designed for the computationally intensive tasks of training and running artificial intelligence (AI) and machine learning models. Unlike general-purpose data centers, they are often optimized for the parallel processing demands of AI workloads, typically using hardware such as AI accelerators and high-speed interconnects.",
+    "url": "https://en.wikipedia.org/wiki/AI_data_center"
   }
 ]
