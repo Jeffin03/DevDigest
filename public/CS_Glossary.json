@@ -4247,5 +4247,12 @@
     "topic": "Cloud printing",
     "definition": "There are, in essence, three kinds of cloud printing.",
     "url": "https://en.wikipedia.org/wiki/Cloud_printing"
+  },
+  {
+    "date_added": "2026-12-19",
+    "category": "Cybersecurity",
+    "topic": "Smartphone kill switch",
+    "definition": "A smartphone kill switch is a software-based security feature that allows a smartphone's owner to remotely render it inoperable if it is lost or stolen, thereby deterring theft. There have been a number of initiatives to legally require kill switches on smartphones.",
+    "url": "https://en.wikipedia.org/wiki/Smartphone_kill_switch"
   }
 ]
