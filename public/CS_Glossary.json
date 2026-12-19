@@ -4240,5 +4240,12 @@
     "topic": "Open-source software security",
     "definition": "Open-source software security is the measure of assurance or guarantee in the freedom from danger and risk inherent to an open-source software system.",
     "url": "https://en.wikipedia.org/wiki/Open-source_software_security"
+  },
+  {
+    "date_added": "2026-12-19",
+    "category": "Infrastructure",
+    "topic": "Cloud printing",
+    "definition": "There are, in essence, three kinds of cloud printing.",
+    "url": "https://en.wikipedia.org/wiki/Cloud_printing"
   }
 ]
