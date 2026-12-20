@@ -4261,5 +4261,12 @@
     "topic": "AI data center",
     "definition": "An AI data center is a specialized data center facility designed for the computationally intensive tasks of training and running artificial intelligence (AI) and machine learning models. Unlike general-purpose data centers, they are often optimized for the parallel processing demands of AI workloads, typically using hardware such as AI accelerators and high-speed interconnects.",
     "url": "https://en.wikipedia.org/wiki/AI_data_center"
+  },
+  {
+    "date_added": "2026-12-20",
+    "category": "Infrastructure",
+    "topic": "Microsoft Azure",
+    "definition": "Microsoft Azure, sometimes stylized Azure, and formerly Windows Azure, is the cloud computing platform developed by Microsoft. It offers management, access and development of applications and services to individuals, companies, and governments through its global infrastructure. Microsoft Azure supports multiple programming languages, tools, and frameworks, including Microsoft-specific and third-party software and systems.",
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Azure"
   }
 ]
