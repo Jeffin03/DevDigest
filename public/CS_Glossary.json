@@ -4268,5 +4268,12 @@
     "topic": "Microsoft Azure",
     "definition": "Microsoft Azure, sometimes stylized Azure, and formerly Windows Azure, is the cloud computing platform developed by Microsoft. It offers management, access and development of applications and services to individuals, companies, and governments through its global infrastructure. Microsoft Azure supports multiple programming languages, tools, and frameworks, including Microsoft-specific and third-party software and systems.",
     "url": "https://en.wikipedia.org/wiki/Microsoft_Azure"
+  },
+  {
+    "date_added": "2026-12-21",
+    "category": "Network Infrastructure",
+    "topic": "Network block device",
+    "definition": "On Linux, network block device (NBD) is a network protocol that can be used to forward a block device from one machine to a second machine. As an example, a local machine can access a hard disk drive that is attached to another computer.",
+    "url": "https://en.wikipedia.org/wiki/Network_block_device"
   }
 ]
