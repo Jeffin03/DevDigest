@@ -4275,5 +4275,12 @@
     "topic": "Network block device",
     "definition": "On Linux, network block device (NBD) is a network protocol that can be used to forward a block device from one machine to a second machine. As an example, a local machine can access a hard disk drive that is attached to another computer.",
     "url": "https://en.wikipedia.org/wiki/Network_block_device"
+  },
+  {
+    "date_added": "2026-12-21",
+    "category": "Programming Languages",
+    "topic": "Ada (programming language)",
+    "definition": "Ada is a structured, statically typed, imperative, and object-oriented high-level programming language, inspired by Pascal and other languages. It has built-in language support for design by contract (DbC), extremely strong typing, explicit concurrency, tasks, synchronous message passing, protected objects, and non-determinism. Ada improves code safety and maintainability by using the compiler to find errors in favor of runtime errors. Ada is an international technical standard, jointly defined by the International Organization for Standardization (ISO), and the International Electrotechnical Commission (IEC). As of May 2023, the standard, ISO/IEC 8652:2023, is called Ada 2022 informally.",
+    "url": "https://en.wikipedia.org/wiki/Ada_(programming_language)"
   }
 ]
