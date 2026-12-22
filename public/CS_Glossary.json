@@ -4289,5 +4289,12 @@
     "topic": "FTOS",
     "definition": "FTOS or Force10 Operating System is a discontinued firmware family used on Force10 Ethernet switches. It has a similar functionality as Cisco's NX-OS or Juniper's Junos. FTOS 10 is running on Debian. As part of a re-branding strategy of Dell, FTOS was renamed to Dell Networking Operating System (DNOS) 9.x or above, while the legacy PowerConnect switches use DNOS 6.x: see the separate article on DNOS.",
     "url": "https://en.wikipedia.org/wiki/FTOS"
+  },
+  {
+    "date_added": "2026-12-22",
+    "category": "Infrastructure",
+    "topic": "D4Science",
+    "definition": "D4Science is an organisation operating a Data Infrastructure offering services by community-driven virtual research environments. In particular, it supports communities of practice willing to implement open science practices. The infrastructure follows the system of systems approach, where the constituent systems offer \"resources\" assembled together to implement the overall set of D4Science services. In particular, D4Science aggregates \"domain agnostic\" service providers as well as community-specific ones to build a unifying space where the aggregated resources can be exploited via Virtual research Environments and their services.",
+    "url": "https://en.wikipedia.org/wiki/D4Science"
   }
 ]
