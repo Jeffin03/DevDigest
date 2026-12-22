@@ -4282,5 +4282,12 @@
     "topic": "Ada (programming language)",
     "definition": "Ada is a structured, statically typed, imperative, and object-oriented high-level programming language, inspired by Pascal and other languages. It has built-in language support for design by contract (DbC), extremely strong typing, explicit concurrency, tasks, synchronous message passing, protected objects, and non-determinism. Ada improves code safety and maintainability by using the compiler to find errors in favor of runtime errors. Ada is an international technical standard, jointly defined by the International Organization for Standardization (ISO), and the International Electrotechnical Commission (IEC). As of May 2023, the standard, ISO/IEC 8652:2023, is called Ada 2022 informally.",
     "url": "https://en.wikipedia.org/wiki/Ada_(programming_language)"
+  },
+  {
+    "date_added": "2026-12-22",
+    "category": "Network Infrastructure",
+    "topic": "FTOS",
+    "definition": "FTOS or Force10 Operating System is a discontinued firmware family used on Force10 Ethernet switches. It has a similar functionality as Cisco's NX-OS or Juniper's Junos. FTOS 10 is running on Debian. As part of a re-branding strategy of Dell, FTOS was renamed to Dell Networking Operating System (DNOS) 9.x or above, while the legacy PowerConnect switches use DNOS 6.x: see the separate article on DNOS.",
+    "url": "https://en.wikipedia.org/wiki/FTOS"
   }
 ]
