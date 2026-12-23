@@ -4296,5 +4296,12 @@
     "topic": "D4Science",
     "definition": "D4Science is an organisation operating a Data Infrastructure offering services by community-driven virtual research environments. In particular, it supports communities of practice willing to implement open science practices. The infrastructure follows the system of systems approach, where the constituent systems offer \"resources\" assembled together to implement the overall set of D4Science services. In particular, D4Science aggregates \"domain agnostic\" service providers as well as community-specific ones to build a unifying space where the aggregated resources can be exploited via Virtual research Environments and their services.",
     "url": "https://en.wikipedia.org/wiki/D4Science"
+  },
+  {
+    "date_added": "2026-12-23",
+    "category": "Network Infrastructure",
+    "topic": "Named data networking",
+    "definition": "Named Data Networking (NDN) is a proposed Future Internet architecture that seeks to address problems in contemporary internet architectures like IP. NDN has its roots in an earlier project, Content-Centric Networking (CCN), which Van Jacobson first publicly presented in 2006. The NDN project is investigating Jacobson's proposed evolution from today's host-centric network architecture IP to a data-centric network architecture (NDN). The stated goal of this project is that with a conceptually simple shift, far-reaching implications for how people design, develop, deploy, and use networks and applications could be realized.",
+    "url": "https://en.wikipedia.org/wiki/Named_data_networking"
   }
 ]
