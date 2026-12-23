@@ -4303,5 +4303,12 @@
     "topic": "Named data networking",
     "definition": "Named Data Networking (NDN) is a proposed Future Internet architecture that seeks to address problems in contemporary internet architectures like IP. NDN has its roots in an earlier project, Content-Centric Networking (CCN), which Van Jacobson first publicly presented in 2006. The NDN project is investigating Jacobson's proposed evolution from today's host-centric network architecture IP to a data-centric network architecture (NDN). The stated goal of this project is that with a conceptually simple shift, far-reaching implications for how people design, develop, deploy, and use networks and applications could be realized.",
     "url": "https://en.wikipedia.org/wiki/Named_data_networking"
+  },
+  {
+    "date_added": "2026-12-23",
+    "category": "Programming Languages",
+    "topic": "Universal Test Specification Language",
+    "definition": "Universal Test Specification Language (UTSL) is a programming language used to describe ASIC tests in a format that leads to an automated translation of the test specification into an executable test code. UTSL is platform independent and provided a code generation interface for a specific platform is available, UTSL code can be translated into the programming language of a specific Automatic Test Equipment (ATE).",
+    "url": "https://en.wikipedia.org/wiki/Universal_Test_Specification_Language"
   }
 ]
