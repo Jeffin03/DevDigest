@@ -4324,5 +4324,12 @@
     "topic": "Unit of work",
     "definition": "A unit of work is a behavioral pattern in software development. Martin Fowler has defined it as everything one does during a business transaction which can affect the database. When the unit of work is finished, it will provide everything that needs to be done to change the database as a result of the work.",
     "url": "https://en.wikipedia.org/wiki/Unit_of_work"
+  },
+  {
+    "date_added": "2026-12-25",
+    "category": "Infrastructure",
+    "topic": "Digital transaction management",
+    "definition": "Digital transaction management (DTM) is a category of cloud services designed to digitally manage document-based transactions. DTM removes the friction inherent in transactions that involve people, documents, and data to create faster, easier, more convenient, and secure processes. DTM goes beyond content and document management to include e-signatures, authentication and non-repudiation; enabling co-browsing between the customer and the business; document transfer and certification; secure archiving that goes beyond records management; and a variety of meta-processes around managing electronic transactions and the documents associated with them.",
+    "url": "https://en.wikipedia.org/wiki/Digital_transaction_management"
   }
 ]
