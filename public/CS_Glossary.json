@@ -4338,5 +4338,12 @@
     "topic": "CISPE",
     "definition": "CISPE is a non-profit trade association for infrastructure as a service (IaaS) cloud providers in Europe. It was started to aid IaaS providers in explaining their business model to policymakers.",
     "url": "https://en.wikipedia.org/wiki/CISPE"
+  },
+  {
+    "date_added": "2026-12-26",
+    "category": "Network Infrastructure",
+    "topic": "Directory System Agent",
+    "definition": "A Directory System Agent (DSA) is the element of an X.500 directory service that provides User Agents with access to a portion of the directory. X.500 is an international standard developed by the International Organization for Standardization (ISO), and the International Telecommunication Union (ITU-T). The model and function of a directory system agent are specified in ITU-T Recommendation X.501.",
+    "url": "https://en.wikipedia.org/wiki/Directory_System_Agent"
   }
 ]
