@@ -4352,5 +4352,12 @@
     "topic": "Machine perception",
     "definition": "Machine perception is the capability of a computer system to interpret data in a manner that is similar to the way humans use their senses to relate to the world around them. Computers take in and respond to their environment through attached hardware. Until recently, input was limited to a keyboard or a mouse, but advances in both hardware and software have allowed computers to take in sensory input in a way similar to humans.",
     "url": "https://en.wikipedia.org/wiki/Machine_perception"
+  },
+  {
+    "date_added": "2026-12-27",
+    "category": "Hardware",
+    "topic": "Transport triggered architecture",
+    "definition": "In computer architecture, a transport triggered architecture (TTA) is a kind of processor design in which programs directly control the internal transport buses of a processor. Computation happens as a side effect of data transports: writing data into a triggering port of a functional unit triggers the functional unit to start a computation. This is similar to what happens in a systolic array. Due to its modular structure, TTA is an ideal processor template for application-specific instruction set processors (ASIP) with customized datapath but without the inflexibility and design cost of fixed function hardware accelerators.",
+    "url": "https://en.wikipedia.org/wiki/Transport_triggered_architecture"
   }
 ]
