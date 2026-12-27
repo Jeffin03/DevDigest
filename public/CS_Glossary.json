@@ -4359,5 +4359,12 @@
     "topic": "Transport triggered architecture",
     "definition": "In computer architecture, a transport triggered architecture (TTA) is a kind of processor design in which programs directly control the internal transport buses of a processor. Computation happens as a side effect of data transports: writing data into a triggering port of a functional unit triggers the functional unit to start a computation. This is similar to what happens in a systolic array. Due to its modular structure, TTA is an ideal processor template for application-specific instruction set processors (ASIP) with customized datapath but without the inflexibility and design cost of fixed function hardware accelerators.",
     "url": "https://en.wikipedia.org/wiki/Transport_triggered_architecture"
+  },
+  {
+    "date_added": "2026-12-27",
+    "category": "Web Development",
+    "topic": "Webmaster",
+    "definition": "A webmaster is a person responsible for maintaining one or many websites. The title may refer to web architects, web developers, site authors, website administrators, website owners, website coordinators, or website publishers. The term is sometimes used in the tongue-in-cheek feminine form webmistress.",
+    "url": "https://en.wikipedia.org/wiki/Webmaster"
   }
 ]
