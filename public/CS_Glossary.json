@@ -4366,5 +4366,12 @@
     "topic": "Webmaster",
     "definition": "A webmaster is a person responsible for maintaining one or many websites. The title may refer to web architects, web developers, site authors, website administrators, website owners, website coordinators, or website publishers. The term is sometimes used in the tongue-in-cheek feminine form webmistress.",
     "url": "https://en.wikipedia.org/wiki/Webmaster"
+  },
+  {
+    "date_added": "2026-12-28",
+    "category": "Network Infrastructure",
+    "topic": "OpenDaylight Project",
+    "definition": "The OpenDaylight Project is a collaborative open-source project hosted by the Linux Foundation. The project serves as a platform for software-defined networking (SDN) for customizing, automating and monitoring computer networks of any size and scale.",
+    "url": "https://en.wikipedia.org/wiki/OpenDaylight_Project"
   }
 ]
