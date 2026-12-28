@@ -4373,5 +4373,12 @@
     "topic": "OpenDaylight Project",
     "definition": "The OpenDaylight Project is a collaborative open-source project hosted by the Linux Foundation. The project serves as a platform for software-defined networking (SDN) for customizing, automating and monitoring computer networks of any size and scale.",
     "url": "https://en.wikipedia.org/wiki/OpenDaylight_Project"
+  },
+  {
+    "date_added": "2026-12-28",
+    "category": "Cybersecurity",
+    "topic": "Quantum threat",
+    "definition": "Q-Day or simply the quantum threat refers to the theoretical date when quantum computers have reached the point where they can break the asymmetric encryption that secures the vast majority of the digital world today. Although the exact date remains uncertain, governments, standards bodies, and major technology companies increasingly argued in 2026 that the more immediate challenge is not predicting Q-Day but completing post-quantum cryptography (PQC) migration before vulnerable cryptography reaches end-of-life. This concept, similar to the year 2000 problem (Y2K) concept in that it was both a pre-planned future date and the actual date of the Y2K event, differs in that the Q-Day cannot be circled on a calendar currently because no one knows when it will occur. Virtually during every discussion of this topic, people will mention it as an extension of the post-quantum cryptography (PQC).",
+    "url": "https://en.wikipedia.org/wiki/Quantum_threat"
   }
 ]
