@@ -4394,5 +4394,12 @@
     "topic": "Instruction window",
     "definition": "An instruction window in computer architecture refers to the set of instructions which can execute out-of-order in a speculative processor.",
     "url": "https://en.wikipedia.org/wiki/Instruction_window"
+  },
+  {
+    "date_added": "2026-12-30",
+    "category": "Cryptography",
+    "topic": "Voice inversion",
+    "definition": "Voice inversion scrambling is an analog method of obscuring the content of a transmission. It is sometimes used in public service radio, automobile racing, cordless telephones and the Family Radio Service. Without a descrambler, the transmission makes the speaker \"sound like Donald Duck\". Despite the term, the technique operates on the passband of the information and so can be applied to any information being transmitted.",
+    "url": "https://en.wikipedia.org/wiki/Voice_inversion"
   }
 ]
