@@ -4401,5 +4401,12 @@
     "topic": "Voice inversion",
     "definition": "Voice inversion scrambling is an analog method of obscuring the content of a transmission. It is sometimes used in public service radio, automobile racing, cordless telephones and the Family Radio Service. Without a descrambler, the transmission makes the speaker \"sound like Donald Duck\". Despite the term, the technique operates on the passband of the information and so can be applied to any information being transmitted.",
     "url": "https://en.wikipedia.org/wiki/Voice_inversion"
+  },
+  {
+    "date_added": "2026-12-30",
+    "category": "Network Infrastructure",
+    "topic": "Slashdot effect",
+    "definition": "The Slashdot effect, also known as slashdotting or the hug of death, occurs when a popular website links to a smaller website, causing a massive increase in traffic. This overloads the smaller site, causing it to slow down or even temporarily become unavailable. Typically, less robust sites are unable to cope with the huge increase in traffic and become unavailable – common causes are lack of sufficient data bandwidth, servers that fail to cope with the high number of requests, and traffic quotas. Sites that are maintained on shared hosting services often fail when confronted with the Slashdot effect. This has the same effect as a denial-of-service attack, albeit accidentally. The name stems from the huge influx of web traffic which would result from the technology news site Slashdot linking to websites. The term flash crowd is a more generic term.",
+    "url": "https://en.wikipedia.org/wiki/Slashdot_effect"
   }
 ]
