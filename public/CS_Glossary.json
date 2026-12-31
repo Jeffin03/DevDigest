@@ -4415,5 +4415,12 @@
     "topic": "Wireless data center",
     "definition": "A Wireless Data center is a type of data center that uses wireless communication technology instead of cables to store, process and retrieve data for enterprises. The development of Wireless Data centers arose as a solution to growing cabling complexity and hotspots. The wireless technology was introduced by Shin et al., who replaced all cables with 60 GHz wireless connections at the Cayley data center.",
     "url": "https://en.wikipedia.org/wiki/Wireless_data_center"
+  },
+  {
+    "date_added": "2026-12-31",
+    "category": "Network Infrastructure",
+    "topic": "DECbit",
+    "definition": "DECbit is a TCP congestion control technique implemented in routers to avoid congestion. Its utility is to predict possible congestion and prevent it.",
+    "url": "https://en.wikipedia.org/wiki/DECbit"
   }
 ]
