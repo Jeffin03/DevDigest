@@ -4429,5 +4429,12 @@
     "topic": "Operating system",
     "definition": "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs.",
     "url": "https://en.wikipedia.org/wiki/Operating_system"
+  },
+  {
+    "date_added": "2027-01-01",
+    "category": "Artificial Intelligence",
+    "topic": "Wadhwani Institute for Artificial Intelligence",
+    "definition": "Wadhwani AI, based in Mumbai, Maharashtra, is an independent, non-profit institute. Founded in 2018, it is dedicated to developing artificial intelligence solutions for social good. Their mission is to build AI-based innovations and solutions for underserved communities in developing countries, for a wide range of domains including agriculture, education, financial inclusion, healthcare, and infrastructure.",
+    "url": "https://en.wikipedia.org/wiki/Wadhwani_Institute_for_Artificial_Intelligence"
   }
 ]
