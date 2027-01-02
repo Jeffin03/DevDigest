@@ -4443,5 +4443,12 @@
     "topic": "IEEE P1906.1",
     "definition": "The IEEE P1906.1 - Recommended Practice for Nanoscale and Molecular Communication Framework is a standards working group sponsored by the IEEE Communications Society Standards Development Board whose goal is to develop a common framework for nanoscale and molecular communication. Because this is an emerging technology, the standard is designed to encourage innovation by reaching consensus on a common definition, terminology, framework, goals, metrics, and use-cases that encourage innovation and enable the technology to advance at a faster rate. The draft passed an initial sponsor balloting with comments on January 2, 2015. The comments were addressed by the working group and the resulting draft ballot passed again on August 17, 2015. Finally, additional material regarding SBML was contributed and the final draft passed again on October 15, 2015. The draft standard was approved by IEEE RevCom in the final quarter of 2015.",
     "url": "https://en.wikipedia.org/wiki/IEEE_P1906.1"
+  },
+  {
+    "date_added": "2027-01-02",
+    "category": "Infrastructure",
+    "topic": "Multisite cloud",
+    "definition": "A multisite cloud is a cloud composed of several single sites, each from the same or different providers and explicitly accessible to cloud users. In the multisite cloud environment, the tasks of a program or a workflow should be scheduled in order to achieve efficient processing.",
+    "url": "https://en.wikipedia.org/wiki/Multisite_cloud"
   }
 ]
